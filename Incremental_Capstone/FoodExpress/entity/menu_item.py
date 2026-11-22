@@ -1,8 +1,9 @@
-
 class MenuItem:
 
-    def __init__(self, item_id=0, item_name="", price=0.0):
+    def __init__(self, item_id=0, item_name="", price=0.0,
+                 restaurant_id=0):
         self.item_id = item_id
+        self.restaurant_id = restaurant_id
         self.item_name = item_name
         self.price = price
 
