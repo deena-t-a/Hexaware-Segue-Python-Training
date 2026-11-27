@@ -1,0 +1,18 @@
+LOAN ELIGIBILITY ENGINE - Python 3.13
+ID    NAME       CREDIT BAND EMI RATIO DECISION   PRODUCT
+---------------------------------------------------------------------------
+
+Processing applicants with daily approval limit = 3
+101   Ananya     Excellent    33.33% APPROVED   Premium Loan
+102   Bharath    Good         31.25% APPROVED   Standard Loan
+103   Charan     Excellent    22.22% REJECTED   Premium Loan
+104   Divya      Fair         34.00% APPROVED   Basic Loan
+Daily approval limit reached: 3 approvals. Stopping for today.
+
+LOOP-ELSE DEMONSTRATION
+
+Processing applicants with daily approval limit = 10
+Applicant 106 - Farah: INVALID - Income must be greater than zero
+Applicant 107 - Gokul: INVALID - Negative age
+Applicant 108 - Harini: INVALID - Credit score must be between 300 and 900
+Loop completed normally: 3 approvals; daily limit was not reached.

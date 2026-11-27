@@ -1,0 +1,49 @@
+=== Electricity Distribution Billing Calculator ===
+Enter consumer category (domestic / commercial / industrial): domestic
+Late payment? (y/n): n
+Online payment? (y/n): y
+
+Enter meter reading in units (or 'q' to quit): -15
+Invalid reading '-15'. Please enter a non-negative number or 'q'.
+
+Enter meter reading in units (or 'q' to quit): abc
+Invalid reading 'abc'. Please enter a non-negative number or 'q'.
+
+Enter meter reading in units (or 'q' to quit): 85
+================================================
+                Reading #1 Bill                 
+================================================
+Consumer Category                        Domestic
+Consumption (Units)                         85.00
+Energy Charge                              255.00
+Fixed Charge                                50.00
+Subtotal                                   305.00
+Late-Payment Surcharge                       0.00
+Online-Payment Rebate                       -9.15
+------------------------------------------------
+Net Payable Amount                         295.85
+================================================
+
+Enter meter reading in units (or 'q' to quit): q
+Exiting meter reading loop.
+
+========================================================================
+                 12-MONTH CONSUMPTION STATEMENT (Domestic)                
+========================================================================
+Month              Units       Energy      Fixed       Bill Amt
+------------------------------------------------------------------------
+January            85.00       255.00      50.00         305.00
+February          120.00       390.00      50.00         440.00
+March             120.00       390.00      50.00         440.00
+April             120.00       390.00      50.00         440.00
+May               120.00       390.00      50.00         440.00
+June              120.00       390.00      50.00         440.00
+July              120.00       390.00      50.00         440.00
+August            120.00       390.00      50.00         440.00
+September         120.00       390.00      50.00         440.00
+October           120.00       390.00      50.00         440.00
+November          120.00       390.00      50.00         440.00
+December          120.00       390.00      50.00         440.00
+------------------------------------------------------------------------
+Annual Total     1405.00                                 5185.00
+========================================================================
