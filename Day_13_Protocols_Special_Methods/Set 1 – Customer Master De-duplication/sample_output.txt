@@ -1,0 +1,62 @@
+
+COMPANY: ABC Customer Solutions
+
+========== CUSTOMER RECORDS ==========
+Arun Kumar <arun@example.com>
+Arun K <arun@example.com>
+Priya Sharma <priya@example.com>
+Rahul Das <rahul@example.com>
+Priya S <priya@example.com>
+
+========== DE-DUPLICATION ==========
+Original record count: 5
+Unique customer count: 3
+Duplicates removed   : 2
+
+Customer(name='Arun Kumar', email='arun@example.com', phone='9876543210')
+Customer(name='Priya Sharma', email='priya@example.com', phone='9123456780')
+Customer(name='Rahul Das', email='rahul@example.com', phone='9988776655')
+
+========== CSV CONSTRUCTION ==========
+Created customer: Meera Nair <meera@example.com>
+Valid email: True
+Invalid email: False
+
+========== NOTIFICATION DEMONSTRATION ==========
+EMAIL sent to arun@example.com: Your customer record is updated.
+SMS sent to 9876543210: Your customer record is updated.
+
+========== VALUE OBJECT COMPARISON ==========
+Frozen Dataclass: CustomerData(name='Arun Kumar', email='arun@example.com', phone='9876543210')
+NamedTuple      : CustomerTuple(name='Arun Kumar', email='arun@example.com', phone='9876543210')
+
+--- Mutability Test ---
+Regular Customer after modification: Arun Updated
+Frozen Dataclass: Modification not allowed
+NamedTuple: Modification not allowed
+
+--- Hashability Test ---
+Frozen Dataclass hashable: True
+NamedTuple hashable      : True
+
+--- Memory Comparison ---
+Dataclass approximate memory: [platform-dependent] bytes
+NamedTuple approximate memory: [platform-dependent] bytes
+Note: Memory values depend on the Python version and system.
+
+========== STRING HANDLING ==========
+Original string : '  Customer Master  '
+Cleaned string  : 'Customer Master'
+Original remains: '  Customer Master  '
+First name      : Arun
+Last name       : Kumar
+Normalized email: arun@example.com
+Masked phone    : ********3210
+
+========== STRING IDENTITY ==========
+Before interning, same object: False
+ID of text1: [runtime-generated ID]
+ID of text2: [runtime-generated ID]
+After interning, same object : True
+ID of interned1: [same runtime-generated ID]
+ID of interned2: [same runtime-generated ID]

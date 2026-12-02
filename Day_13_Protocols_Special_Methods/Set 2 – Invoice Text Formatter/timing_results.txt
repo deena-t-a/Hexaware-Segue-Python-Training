@@ -1,0 +1,8 @@
+
+STRING BUILDING PERFORMANCE RESULTS
+=======================================================
+Using +=           : [measured time] seconds
+Using join()       : [measured time] seconds
+Using StringIO     : [measured time] seconds
+
+All three methods produced identical output.

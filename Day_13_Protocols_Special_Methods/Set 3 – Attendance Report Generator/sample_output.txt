@@ -1,0 +1,57 @@
+
+=====================================================================================
+ATTENDANCE REPORT GENERATOR
+=====================================================================================
+
+LEARNER DETAILS
+L101 - Asha
+L102 - Ravi
+L103 - Meena
+L104 - Arjun
+
+LEARNER ID VALIDATION
+L101: True
+ABC1: False
+
+DICTIONARY KEY DEMONSTRATION
+Learner dictionary entries: 3
+Course dictionary entries: 2
+Learner lookup using equivalent key: 90.0
+Course lookup using equivalent key: 88
+
+
+=====================================================================================
+====================TRAINING DEPARTMENT - ATTENDANCE REPORT=====================
+
+Course: PY101 - Python Programming
+
+LEARNER ID     LEARNER NAME             DATE                  STATUS
+--------------------------------------------------------------------
+L101           Asha                    2024-03-01                 P
+L102           Ravi                    2024-03-01                 A
+L103           Meena                   2024-03-01                 P
+L104           Arjun                   2024-03-01                 P
+L105           Kiran                   2024-03-01                 P
+--------------------------------------------------------------------
+Total Learners : 5
+Present        : 4
+Absent         : 1
+Attendance %  :   80.00%
+=====================================================================================
+
+MALFORMED LINE REPORT
+-------------------------------------------------------------------------------------
+Line 6: 'L10|Invalid ID|2024-03-01|P' -> Invalid learner ID
+Line 7: 'L106|Missing Status|2024-03-01' -> Expected exactly four fields
+Line 8: 'L107||2024-03-01|P' -> Learner name cannot be empty
+Line 9: 'L108|Wrong Date|2024/03/01|P' -> Invalid date; expected YYYY-MM-DD
+Line 10: 'L109|Unknown Status|2024-03-01|X' -> Status must be P or A
+
+Valid records     : 5
+Malformed records : 5
+
+IMMUTABLE ATTENDANCE RECORD DEMONSTRATION
+-------------------------------------------------------------------------------------
+Original record: AttendanceRecord(learner_id='L101', learner_name='Asha', attendance_date='2024-03-01', status='P')
+Modification rejected: cannot assign to field 'status'
+Record after attempted modification: AttendanceRecord(learner_id='L101', learner_name='Asha', attendance_date='2024-03-01', status='P')

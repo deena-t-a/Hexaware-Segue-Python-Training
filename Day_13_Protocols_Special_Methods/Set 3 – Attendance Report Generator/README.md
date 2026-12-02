@@ -1,0 +1,271 @@
+
+# Attendance Report Generator
+
+## Project Information
+
+- **Project Name:** Attendance Report Generator
+
+## Business Scenario
+
+A training department needs to generate plain-text attendance reports for different courses and batches. The system compares learner and course objects, validates attendance records, identifies malformed input lines, and produces accurate attendance percentages.
+
+## Tasks Implemented
+
+### Task 1: Learner and Course Classes with __eq__() and __hash__()
+
+The `Learner` class uses the learner ID as its unique identity.
+
+The `Course` class uses the course code as its unique identity.
+
+Both classes implement:
+
+- `__eq__()` to compare objects based on their unique identifiers.
+- `__hash__()` to generate hash values using the same identifiers.
+
+These methods allow objects to be used as dictionary keys.
+
+For example:
+
+```python
+learner1 = Learner("L101", "Asha")
+learner2 = Learner("L101", "Asha Duplicate")
+
+attendance = {
+    learner1: 90.0
+}
+
+print(attendance[learner2])
+```
+
+Expected output:
+
+```text
+90.0
+```
+
+Although the two objects have different names, their learner IDs are equal. Therefore, they are treated as equivalent dictionary keys.
+
+**Important theory note:** If two objects are equal according to `__eq__()`, they must return the same hash value through `__hash__()`. Both methods should use the same identity field.
+
+### Task 2: Attendance Report Formatting
+
+The report uses Python string methods:
+
+| Method | Purpose |
+|---|---|
+| `center()` | Centres the report title |
+| `ljust()` | Aligns learner ID and name to the left |
+| `rjust()` | Aligns status values to the right |
+| `format()` | Displays attendance percentage with two decimal places |
+| `join()` | Combines report lines into one string |
+
+The attendance percentage is calculated using:
+
+```python
+attendance_percentage = (present / total) * 100
+```
+
+The report displays learner details, present count, absent count, and attendance percentage.
+
+### Task 3: Parsing and Validating Attendance Lines
+
+The input format is:
+
+```text
+L101|Asha|2024-03-01|P
+```
+
+The four fields are:
+
+1. Learner ID
+2. Learner name
+3. Attendance date
+4. Attendance status
+
+String methods used:
+
+- `strip()` removes unnecessary spaces.
+- `split("|")` separates the fields.
+- `upper()` normalizes the status.
+- `startswith()` checks the learner ID prefix.
+- `isdigit()` checks the numeric part of the learner ID.
+
+The program also validates the date using `date.fromisoformat()`.
+
+Valid attendance statuses:
+
+- P = Present
+- A = Absent
+
+Malformed lines are reported with their line number and the reason for rejection.
+
+### Task 4: Immutable AttendanceRecord
+
+The `AttendanceRecord` class uses:
+
+```python
+@dataclass(frozen=True)
+class AttendanceRecord:
+    learner_id: str
+    learner_name: str
+    attendance_date: str
+    status: str
+```
+
+The `frozen=True` option prevents normal attribute reassignment after object creation.
+
+Example:
+
+```python
+record = AttendanceRecord(
+    "L101", "Asha", "2024-03-01", "P"
+)
+
+record.status = "A"
+```
+
+Expected result:
+
+```text
+FrozenInstanceError
+```
+
+This protects attendance records from accidental modification.
+
+### Task 5: Static Method and Class Method
+
+#### Static Method
+
+`is_valid_learner_id()` checks whether an ID follows the required format: one letter L followed by three digits.
+
+Examples:
+
+- L101: Valid
+- L205: Valid
+- ABC1: Invalid
+- L10: Invalid
+
+It does not require an existing Learner object.
+
+#### Class Method
+
+`from_dictionary()` creates a Learner object from dictionary data.
+
+Example:
+
+```python
+learner_data = {
+    "learner_id": "L104",
+    "name": "Arjun"
+}
+
+learner = Learner.from_dictionary(learner_data)
+```
+
+The class method uses `cls` to create an instance of the class.
+
+## Theory: String Immutability
+
+Strings in Python are immutable. This means that once a string is created, its characters cannot be changed in place.
+
+Example:
+
+```python
+name = "Asha"
+
+# This creates a new string and reassigns the variable.
+name = name.upper()
+
+print(name)
+```
+
+Output:
+
+```text
+ASHA
+```
+
+The original string object was not modified. The `upper()` method returned a new string, and the variable was assigned to that new string.
+
+Another example:
+
+```python
+text = "Python"
+
+# This would raise TypeError:
+# text[0] = "J"
+```
+
+String immutability makes strings safer to share and use as dictionary keys.
+
+## Theory: Dunder Methods
+
+Dunder methods are special Python methods whose names begin and end with double underscores.
+
+| Method | Purpose |
+|---|---|
+| `__init__()` | Initializes an object |
+| `__eq__()` | Defines equality comparison |
+| `__hash__()` | Defines the object's hash value |
+| `__str__()` | Returns a user-friendly string |
+| `__repr__()` | Returns a developer-oriented representation |
+
+In this project:
+
+- `Learner.__eq__()` compares learner IDs.
+- `Learner.__hash__()` hashes learner IDs.
+- `Course.__eq__()` compares course codes.
+- `Course.__hash__()` hashes course codes.
+- `AttendanceRecord` is generated by the dataclass decorator.
+
+## Project Structure
+
+```text
+Attendance_Report_Generator/
+├── venv/
+├── attendance_report.py
+├── sample_output.txt
+├── README.md
+└── test_cases.md
+```
+
+## How to Run
+
+### 1. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 2. Activate the environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Execute the program
+
+```bash
+python attendance_report.py
+```
+
+## Expected Result
+
+The program:
+
+- Creates Learner and Course objects.
+- Uses objects as dictionary keys.
+- Generates a formatted attendance report.
+- Parses valid attendance lines.
+- Identifies malformed attendance lines.
+- Demonstrates immutable attendance records.
+- Demonstrates static and class methods.
+- Explains string immutability and dunder methods.

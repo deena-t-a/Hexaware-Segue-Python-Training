@@ -1,0 +1,60 @@
+
+===============================================================
+                         TAX INVOICE
+===============================================================
+
+Invoice Number : INV-2026-001
+Customer Name  : ABC Technologies
+
+---------------------------------------------------------------
+No.  Description                        Qty      Unit Price          Amount
+---------------------------------------------------------------
+1    Laptop                              2       55,000.00      110,000.00
+2    Wireless Mouse                      5          750.00        3,750.00
+3    Keyboard                            3        1,200.00        3,600.00
+4    Monitor                             2       12,500.00       25,000.00
+5    USB Cable                          10          250.00        2,500.00
+---------------------------------------------------------------
+
+Subtotal       : ₹144,850.00
+Tax (18%)      : ₹26,073.00
+---------------------------------------------------------------
+GRAND TOTAL    : ₹170,923.00
+===============================================================
+                 Thank you for your business!
+===============================================================
+
+OBJECT REPRESENTATIONS
+-------------------------------------------------------
+
+Invoice using str():
+[The formatted invoice is displayed again]
+
+Invoice using repr():
+Invoice(invoice_number='INV-2026-001', customer_name='ABC Technologies', line_count=5, total=170923.0)
+
+InvoiceLine using str():
+Laptop | Qty: 2 | Unit Price: ₹55,000.00 | Amount: ₹110,000.00
+
+InvoiceLine using repr():
+InvoiceLine(description='Laptop', quantity=2, unit_price=55000.0)
+
+STRING BUILDING PERFORMANCE
+-------------------------------------------------------
+Using +=           : [measured time] seconds
+Using join()       : [measured time] seconds
+Using StringIO     : [measured time] seconds
+
+Timing results saved to timing_results.txt
+
+PRINTABLE PROTOCOL DEMONSTRATION
+-------------------------------------------------------
+[Formatted invoice is displayed]
+
+PAYMENT RECEIPT
+Transaction ID: TXN1001
+Amount Paid: ₹10,000.00
+
+DELIVERY LABEL
+Recipient: ABC Technologies
+Address: Chennai, Tamil Nadu, India
