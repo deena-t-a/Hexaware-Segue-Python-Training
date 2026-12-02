@@ -1,0 +1,43 @@
+
+========== HOSPITAL INVOICE ==========
+Visit ID       : V001
+Patient ID     : P101
+Patient Name   : Arun Kumar
+Doctor         : D101 - Dr. Meena
+Department     : Cardiology
+Visit Type     : Outpatient
+Total Bill     : Rs. 2000.00
+
+========== HOSPITAL INVOICE ==========
+Visit ID       : V002
+Patient ID     : P102
+Patient Name   : Priya Sharma
+Doctor         : D102 - Dr. Karthik
+Department     : Orthopedics
+Visit Type     : Inpatient
+Total Bill     : Rs. 19500.00
+
+========== HOSPITAL INVOICE ==========
+Visit ID       : V003
+Patient ID     : P103
+Patient Name   : Rahul Das
+Doctor         : D103 - Dr. Anitha
+Department     : Emergency
+Visit Type     : Emergency
+Total Bill     : Rs. 3600.00
+
+========== HOSPITAL BILL SUMMARY ==========
+V001       Arun Kumar         Outpatient   Rs.    2000.00
+V002       Priya Sharma       Inpatient    Rs.   19500.00
+V003       Rahul Das          Emergency    Rs.    3600.00
+-------------------------------------------
+Total Visits   : 3
+Total Revenue  : Rs. 25100.00
+
+========== DEPARTMENT COLLECTIONS ==========
+Department         January    February       March     Row Total
+Cardiology        12000.00    15000.00    14000.00      41000.00
+Orthopedics       10000.00    11000.00    13000.00      34000.00
+Emergency         18000.00    16000.00    20000.00      54000.00
+-----------------------------------------------------------------------------
+Column Total      40000.00    42000.00    47000.00     129000.00

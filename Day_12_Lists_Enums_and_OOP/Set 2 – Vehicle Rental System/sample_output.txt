@@ -1,0 +1,39 @@
+
+========== VEHICLE RENTAL REPORT ==========
+
+-------------------------------------------
+Rental ID       : R001
+Customer        : Arun Kumar
+Vehicle Type    : Car
+Registration No : TN01AB1234
+Rental Days     : 3
+Late Days       : 1
+Daily Rate      : Rs. 2500.00
+Late Fee        : Rs. 500.00
+Rental Amount   : Rs. 8000.00
+
+-------------------------------------------
+Rental ID       : R002
+Customer        : Priya Sharma
+Vehicle Type    : Bike
+Registration No : TN02CD5678
+Rental Days     : 2
+Late Days       : 2
+Daily Rate      : Rs. 800.00
+Late Fee        : Rs. 200.00
+Rental Amount   : Rs. 1800.00
+
+-------------------------------------------
+Rental ID       : R003
+Customer        : Rahul Das
+Vehicle Type    : Van
+Registration No : TN03EF9012
+Rental Days     : 4
+Late Days       : 0
+Daily Rate      : Rs. 4000.00
+Late Fee        : Rs. 0.00
+Rental Amount   : Rs. 16000.00
+
+========== REVENUE SUMMARY ==========
+Total Rentals : 3
+Total Revenue : Rs. 25800.00

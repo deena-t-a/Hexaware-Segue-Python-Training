@@ -1,0 +1,30 @@
+INSURANCE POLICY HIERARCHY - Python 3.13
+
+                 INSURANCE POLICY PREMIUM REPORT
+
+Policy No.   Holder           Policy Type  Status     Annual Premium
+------------------------------------------------------------------------
+MTR1001      Aarav Sharma     MotorPolicy  Active     Rs.  22,400.00
+MTR1002      Diya Kumar       MotorPolicy  Active     Rs.  38,160.00
+HLT2001      Ishaan Rao       HealthPolicy Active     Rs.  11,400.00
+HLT2002      Meera Nair       HealthPolicy Lapsed     Rs.  25,230.00
+TRV3001      Kabir Das        TravelPolicy Active     Rs.   2,040.00
+TRV3002      Sara Ali         TravelPolicy Draft      Rs.   4,600.00
+HOM4001      Rohan Iyer       HomePolicy   Active     Rs.  12,375.00
+HOM4002      Tara Sen         HomePolicy   Active     Rs.  11,250.00
+------------------------------------------------------------------------
+TOTAL ANNUAL PREMIUM                   Rs.  127,455.00
+
+Portfolio Total: Rs. 127,455.00
+
+
+           REGIONAL PREMIUM COLLECTION (Rs.)
+
+Region             January   February       March     Row Total
+----------------------------------------------------------------
+North            125,000.00 132,500.00 128,000.00    385,500.00
+South            148,000.00 151,000.00 149,500.00    448,500.00
+East              98,000.00 102,000.00  99,500.00    299,500.00
+West             110,000.00 115,000.00 112,500.00    337,500.00
+----------------------------------------------------------------
+Column Total     481,000.00 500,500.00 489,500.00  1,471,000.00
