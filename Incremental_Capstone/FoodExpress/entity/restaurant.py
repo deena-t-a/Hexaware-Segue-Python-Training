@@ -1,3 +1,5 @@
+from exception.custom_exceptions import RestaurantAtCapacityException
+
 
 class Restaurant:
 
@@ -17,8 +19,9 @@ class Restaurant:
 
     @capacity_per_hour.setter
     def capacity_per_hour(self, value):
-        if value <= 0:
-            raise ValueError("Capacity must be greater than zero.")
+        if not isinstance(value, int) or isinstance(value, bool) or value <= 0:
+            raise ValueError("Capacity must be a positive integer.")
+
         self._capacity_per_hour = value
 
     def add_menu_item(self, item):
@@ -29,7 +32,9 @@ class Restaurant:
 
     def accept_order(self, order):
         if self.is_at_capacity():
-            raise ValueError("Restaurant has reached its order capacity.")
+            raise RestaurantAtCapacityException(
+                f"{self.name} has reached its order capacity."
+            )
 
         self.current_queue_size += 1
 

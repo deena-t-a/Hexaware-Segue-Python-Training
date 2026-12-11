@@ -8,6 +8,11 @@ from entity.restaurant import Restaurant
 from entity.menu_item import MenuItem
 from entity.order import Order
 from entity.order_item import OrderItem
+from exception.custom_exceptions import (
+    EmptyOrderException,
+    RiderUnavailableException,
+    RestaurantAtCapacityException
+)
 
 
 class TestFoodExpressEntities(unittest.TestCase):
@@ -52,7 +57,11 @@ class TestFoodExpressEntities(unittest.TestCase):
 
     def test_empty_order_rejected(self):
         order = Order(1)
-        with self.assertRaises(ValueError):
+
+        with self.assertRaisesRegex(
+            EmptyOrderException,
+            "An order must contain at least one item."
+        ):
             order.calculate_total()
 
     def test_order_total(self):
@@ -73,7 +82,10 @@ class TestFoodExpressEntities(unittest.TestCase):
         order = Order(1)
         self.rider.status = "BUSY"
 
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(
+            RiderUnavailableException,
+            "Rider is not available to accept a new order."
+        ):
             self.rider.accept_order(order)
 
     def test_rider_completes_delivery(self):
@@ -97,7 +109,10 @@ class TestFoodExpressEntities(unittest.TestCase):
         restaurant = Restaurant(1, "Test", "Indian", "Chennai", 1)
         restaurant.accept_order(Order(1))
 
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(
+            RestaurantAtCapacityException,
+            "Test has reached its order capacity."
+        ):
             restaurant.accept_order(Order(2))
 
     def test_customer_places_order(self):

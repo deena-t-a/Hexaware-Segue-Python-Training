@@ -1,7 +1,7 @@
-
 from datetime import datetime
 
 from entity.person import Person
+from exception.custom_exceptions import RiderUnavailableException
 
 
 class Rider(Person):
@@ -20,15 +20,24 @@ class Rider(Person):
         return f"{self.first_name} {self.last_name}".strip()
 
     def accept_order(self, order):
-        if self.status.upper() in ("BUSY", "OFFLINE"):
-            raise ValueError("Rider is not available.")
+        if self.status.strip().upper() != "AVAILABLE":
+            raise RiderUnavailableException(
+                "Rider is not available to accept a new order."
+            )
+
+        if self.current_order is not None:
+            raise RiderUnavailableException(
+                "Rider already has an active delivery."
+            )
 
         self.current_order = order
         self.status = "BUSY"
 
     def complete_delivery(self):
         if self.current_order is None:
-            raise ValueError("Rider has no active delivery.")
+            raise RiderUnavailableException(
+                "Rider has no active delivery."
+            )
 
         self.current_order.mark_delivered()
         self.current_order = None

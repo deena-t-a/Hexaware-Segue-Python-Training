@@ -1,5 +1,9 @@
-
 from datetime import datetime
+
+from exception.custom_exceptions import (
+    EmptyOrderException,
+    RiderUnavailableException
+)
 
 
 class Order:
@@ -21,20 +25,27 @@ class Order:
 
     def calculate_total(self):
         if not self.items:
-            raise ValueError("An order must contain at least one item.")
+            raise EmptyOrderException(
+                "An order must contain at least one item."
+            )
 
         return sum(item.subtotal() for item in self.items)
 
     def assign_rider(self, rider):
-        if rider.status.upper() in ("BUSY", "OFFLINE"):
-            raise ValueError("Cannot assign an unavailable rider.")
+        if rider is None or rider.status.strip().upper() != "AVAILABLE":
+            raise RiderUnavailableException(
+                "Cannot assign an unavailable rider."
+            )
+
+        if rider.current_order is not None:
+            raise RiderUnavailableException(
+                "Rider already has an active delivery."
+            )
 
         rider.accept_order(self)
         self.rider = rider
 
     def mark_delivered(self):
-        from datetime import datetime
-
         self.status = "Delivered"
         self.delivered_at = datetime.now()
 

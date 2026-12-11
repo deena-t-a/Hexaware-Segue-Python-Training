@@ -10,6 +10,29 @@ from dao.restaurant_service_impl import RestaurantServiceImpl
 from dao.menu_item_service_impl import MenuItemServiceImpl
 from dao.order_service_impl import OrderServiceImpl
 from dao.order_item_service_impl import OrderItemServiceImpl
+from util.db_connection import DBConnection
+
+from exception.custom_exceptions import OrderNotFoundException
+
+
+def _find_available_restaurant(restaurants, menu_items):
+    """Return the first restaurant that has capacity and at least one menu item."""
+    conn = DBConnection.get_connection()
+    cursor = conn.cursor()
+    for restaurant in restaurants:
+        cursor.execute(
+            """
+            SELECT COUNT(*) FROM Orders
+            WHERE RestaurantID = ?
+              AND UPPER(Status) NOT IN ('DELIVERED', 'CANCELLED')
+            """,
+            (restaurant.restaurant_id,)
+        )
+        active = cursor.fetchone()[0]
+        has_items = any(m.restaurant_id == restaurant.restaurant_id for m in menu_items)
+        if active < restaurant.capacity_per_hour and has_items:
+            return restaurant
+    return None
 
 
 class OrderServiceIntegrationTests(unittest.TestCase):
@@ -22,15 +45,17 @@ class OrderServiceIntegrationTests(unittest.TestCase):
 
         customers = self.customer_service.get_all_customers()
         restaurants = self.restaurant_service.get_all_restaurants()
+        all_menu_items = self.menu_item_service.get_all_menu_items()
 
         self.assertTrue(customers, "Seed customers before running tests.")
         self.assertTrue(restaurants, "Seed restaurants before running tests.")
 
         self.customer = customers[0]
-        self.restaurant = restaurants[0]
+        self.restaurant = _find_available_restaurant(restaurants, all_menu_items)
+        self.assertIsNotNone(self.restaurant, "No restaurant with available capacity found.")
 
         matching_items = [
-            item for item in self.menu_item_service.get_all_menu_items()
+            item for item in all_menu_items
             if item.restaurant_id == self.restaurant.restaurant_id
         ]
 
@@ -85,7 +110,11 @@ class OrderServiceIntegrationTests(unittest.TestCase):
 
             # DELETE
             self.assertTrue(self.order_service.delete_order(order_id))
-            self.assertIsNone(self.order_service.get_order_by_id(order_id))
+            with self.assertRaisesRegex(
+                OrderNotFoundException,
+                f"Order with ID {order_id} was not found."
+            ):
+                self.order_service.get_order_by_id(order_id)
 
         finally:
             if order.order_id:
@@ -103,15 +132,17 @@ class OrderItemServiceIntegrationTests(unittest.TestCase):
 
         customers = self.customer_service.get_all_customers()
         restaurants = self.restaurant_service.get_all_restaurants()
+        all_menu_items = self.menu_item_service.get_all_menu_items()
 
         self.assertTrue(customers, "Seed customers before running tests.")
         self.assertTrue(restaurants, "Seed restaurants before running tests.")
 
         self.customer = customers[0]
-        self.restaurant = restaurants[0]
+        self.restaurant = _find_available_restaurant(restaurants, all_menu_items)
+        self.assertIsNotNone(self.restaurant, "No restaurant with available capacity found.")
 
         matching_items = [
-            item for item in self.menu_item_service.get_all_menu_items()
+            item for item in all_menu_items
             if item.restaurant_id == self.restaurant.restaurant_id
         ]
 

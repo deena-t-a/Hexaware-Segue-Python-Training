@@ -2,8 +2,6 @@
 USE FoodExpressDB;
 GO
 
--- Prevent accidental duplicate seed data.
--- Run this script only when the tables are empty.
 IF EXISTS (SELECT 1 FROM Customer)
    OR EXISTS (SELECT 1 FROM Restaurant)
    OR EXISTS (SELECT 1 FROM Rider)
