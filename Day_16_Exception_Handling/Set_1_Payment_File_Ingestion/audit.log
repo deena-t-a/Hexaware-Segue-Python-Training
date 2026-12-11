@@ -1,0 +1,17 @@
+[2026-12-11T10:59:07.391982+00:00] AUDIT_START: Payment settlement audit log opened.
+[2026-12-11T10:59:07.392717+00:00] KEY_ERROR: Row 13: missing or empty required column 'payment_mode'
+[2026-12-11T10:59:07.392961+00:00] INVALID_AMOUNT: Row 26 (TXN-0025): non-numeric amount 'N/A' | cause=ValueError
+[2026-12-11T10:59:07.393101+00:00] INVALID_AMOUNT: Row 34 (TXN-0033): amount must be positive, got -250.0 | cause=None
+[2026-12-11T10:59:07.393296+00:00] KEY_ERROR: Row 48: missing or empty required column 'payment_mode'
+[2026-12-11T10:59:07.393513+00:00] INVALID_AMOUNT: Row 64 (TXN-0063): non-numeric amount 'N/A' | cause=ValueError
+[2026-12-11T10:59:07.393674+00:00] INVALID_AMOUNT: Row 75 (TXN-0074): amount must be positive, got 0.0 | cause=None
+[2026-12-11T10:59:07.393878+00:00] KEY_ERROR: Row 89: missing or empty required column 'payment_mode'
+[2026-12-11T10:59:07.394096+00:00] INVALID_AMOUNT: Row 106 (TXN-0105): non-numeric amount 'N/A' | cause=ValueError
+[2026-12-11T10:59:07.394315+00:00] INVALID_AMOUNT: Row 119 (TXN-0118): amount must be positive, got 0.0 | cause=None
+[2026-12-11T10:59:07.394528+00:00] KEY_ERROR: Row 135: missing or empty required column 'payment_mode'
+[2026-12-11T10:59:07.394766+00:00] INVALID_AMOUNT: Row 153 (TXN-0152): non-numeric amount 'N/A' | cause=ValueError
+[2026-12-11T10:59:07.394877+00:00] INVALID_AMOUNT: Row 161 (TXN-0160): amount must be positive, got 0.0 | cause=None
+[2026-12-11T10:59:07.395122+00:00] KEY_ERROR: Row 180: missing or empty required column 'payment_mode'
+[2026-12-11T10:59:07.395285+00:00] INVALID_AMOUNT: Row 192 (TXN-0191): non-numeric amount 'N/A' | cause=ValueError
+[2026-12-11T10:59:07.395430+00:00] INVALID_AMOUNT: Row 197 (TXN-0196): amount must be positive, got 0.0 | cause=None
+[2026-12-11T10:59:07.395642+00:00] AUDIT_END: Payment settlement audit log closed.

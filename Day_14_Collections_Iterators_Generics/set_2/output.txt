@@ -1,0 +1,41 @@
+--- Sorted by Tuple Key (category asc, stock desc, name asc) ---
+  Electronics  | stock= 25 | Wireless Mouse       (SKU-101)
+  Electronics  | stock= 12 | USB-C Cable          (SKU-102)
+  Home         | stock=  8 | Ceramic Mug          (SKU-201)
+  Home         | stock=  4 | Desk Lamp            (SKU-202)
+  Stationery   | stock= 18 | Notebook A5          (SKU-301)
+  Stationery   | stock=  5 | Gel Pen Pack         (SKU-302)
+
+--- Sorted via @total_ordering ---
+  Electronics  | stock= 25 | Wireless Mouse       (SKU-101)
+  Electronics  | stock= 12 | USB-C Cable          (SKU-102)
+  Home         | stock=  8 | Ceramic Mug          (SKU-201)
+  Home         | stock=  4 | Desk Lamp            (SKU-202)
+  Stationery   | stock= 18 | Notebook A5          (SKU-301)
+  Stationery   | stock=  5 | Gel Pen Pack         (SKU-302)
+
+--- Low-Stock Alerts (stock <= threshold) ---
+  ALERT: SKU-102 - USB-C Cable: stock=12 (threshold=15)
+  ALERT: SKU-201 - Ceramic Mug: stock=8 (threshold=12)
+  ALERT: SKU-202 - Desk Lamp: stock=4 (threshold=5)
+  ALERT: SKU-302 - Gel Pen Pack: stock=5 (threshold=10)
+
+--- Recent Activity Log (Last 10 Movements) ---
+  ADD SKU-202 (Desk Lamp) qty=4
+  ADD SKU-301 (Notebook A5) qty=18
+  UPDATE SKU-102 delta=+6 -> stock=12
+  UPDATE SKU-201 delta=-32 -> stock=8
+  ADD SKU-302 (Gel Pen Pack) qty=5
+  REMOVE SKU-103 (Mechanical Keyboard)
+  UPDATE SKU-301 delta=-1 -> stock=17
+  UPDATE SKU-301 delta=+1 -> stock=18
+  UPDATE SKU-301 delta=-1 -> stock=17
+  UPDATE SKU-301 delta=+1 -> stock=18
+
+--- Generic Repository[T] Iteration ---
+Products in repo (6): ['SKU-101', 'SKU-102', 'SKU-201', 'SKU-202', 'SKU-301', 'SKU-302']
+Suppliers in repo (2): ['Apex Distributors', 'Nova Wholesale']
+
+--- Integer Caching & `is` vs `==` ---
+a=200, b=200 -> a == b: True, a is b: True
+x=int('10000'), y=int('10000') -> x == y: True, x is y: False

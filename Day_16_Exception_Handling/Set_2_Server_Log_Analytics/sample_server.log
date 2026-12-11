@@ -1,0 +1,250 @@
+2026-12-11T08:01:15Z | INFO | notification-worker | 160.07ms | Cache refreshed
+2026-12-11T08:02:30Z | INFO | inventory-api | 120.15ms | Health check passed
+2026-12-11T08:03:45Z | INFO | notification-worker | 161.56ms | Session validated
+2026-12-11T08:05:00Z | INFO | payment-gateway | 170.29ms | Request completed successfully
+2026-12-11T08:06:15Z | INFO | order-service | 38.25ms | Session validated
+2026-12-11T08:07:30Z | INFO | notification-worker | 43.23ms | Cache refreshed
+CORRUPT_RAW_LINE_7 missing delimiters and fields
+2026-12-11T08:10:00Z | CRITICAL | payment-gateway | 4010.38ms | Null pointer while serializing payload
+2026-12-11T08:11:15Z | INFO | payment-gateway | 82.12ms | Cache refreshed
+2026-12-11T08:12:30Z | INFO | payment-gateway | 118.32ms | Cache refreshed
+2026-12-11T08:13:45Z | WARN | order-service | 547.68ms | Slow query detected
+2026-12-11T08:15:00Z | WARN | payment-gateway | 216.11ms | Slow query detected
+2026-12-11T08:16:15Z | INFO | inventory-api | 154.11ms | Health check passed
+2026-12-11T08:17:30Z | INFO | notification-worker | 68.32ms | Request completed successfully
+2026-12-11T08:18:45Z | CRITICAL | order-service | 2068.26ms | JWT signature verification failed
+2026-12-11T08:20:00Z | INFO | notification-worker | 172.66ms | Session validated
+2026-12-11T08:21:15Z | INFO | payment-gateway | 22.72ms | Health check passed
+2026-12-11T08:22:30Z | CRITICAL | inventory-api | 4909.01ms | JWT signature verification failed
+2026-12-11T08:23:45Z | ERROR | auth-service | invalid_ms | Unparseable latency field
+2026-12-11T08:25:00Z | WARN | notification-worker | 258.18ms | Slow query detected
+2026-12-11T08:26:15Z | INFO | notification-worker | 153.52ms | Health check passed
+2026-12-11T08:27:30Z | CRITICAL | notification-worker | 4378.65ms | Database connection pool exhausted
+2026-12-11T08:28:45Z | INFO | auth-service | 105.84ms | Session validated
+2026-12-11T08:30:00Z | CRITICAL | auth-service | 3625.76ms | Rate limit exceeded for tenant
+2026-12-11T08:31:15Z | CRITICAL | inventory-api | 1081.42ms | Upstream timeout after 5000ms
+2026-12-11T08:32:30Z | CRITICAL | payment-gateway | 4648.14ms | Rate limit exceeded for tenant
+2026-12-11T08:33:45Z | INFO | inventory-api | 25.24ms | Health check passed
+2026-12-11T08:35:00Z | INFO | order-service | 73.13ms | Request completed successfully
+2026-12-11T08:36:15Z | ERROR | notification-worker | 3551.42ms | JWT signature verification failed
+2026-12-11T08:37:30Z | INFO | inventory-api | 43.38ms | Cache refreshed
+2026-12-11T08:38:45Z | INFO | auth-service | 164.77ms | Cache refreshed
+2026-12-11T08:40:00Z | INFO | inventory-api | 81.27ms | Cache refreshed
+2026-12-11T08:41:15Z | INFO | payment-gateway | 57.74ms | Health check passed
+2026-12-11T08:42:30Z | INFO | auth-service | 115.19ms | Session validated
+2026-12-11T08:43:45Z | INFO | notification-worker | 143.10ms | Health check passed
+2026-12-11T08:45:00Z | WARN | order-service | 490.39ms | Slow query detected
+2026-12-11T08:46:15Z | ERROR | notification-worker | 2859.06ms | JWT signature verification failed
+2026-12-11T08:47:30Z | INFO | auth-service | 58.97ms | Cache refreshed
+2026-12-11T08:48:45Z | WARN | inventory-api | 480.03ms | Slow query detected
+2026-12-11T08:50:00Z | ERROR | payment-gateway | 748.31ms | Upstream timeout after 5000ms
+2026-12-11T08:51:15Z | INFO | auth-service | 67.83ms | Cache refreshed
+CORRUPT_RAW_LINE_42 missing delimiters and fields
+2026-12-11T08:53:45Z | WARN | auth-service | 584.29ms | Slow query detected
+2026-12-11T08:55:00Z | CRITICAL | payment-gateway | 3470.78ms | JWT signature verification failed
+2026-12-11T08:56:15Z | CRITICAL | notification-worker | 3268.85ms | Upstream timeout after 5000ms
+2026-12-11T08:57:30Z | WARN | payment-gateway | 436.55ms | Slow query detected
+2026-12-11T08:58:45Z | INFO | order-service | 122.17ms | Cache refreshed
+2026-12-11T09:00:00Z | WARN | payment-gateway | 275.67ms | Slow query detected
+2026-12-11T09:01:15Z | INFO | order-service | 52.11ms | Cache refreshed
+2026-12-11T09:02:30Z | WARN | inventory-api | 493.33ms | Slow query detected
+2026-12-11T09:03:45Z | ERROR | order-service | 3646.71ms | Database connection pool exhausted
+2026-12-11T09:05:00Z | ERROR | inventory-api | 4599.44ms | Database connection pool exhausted
+2026-12-11T09:06:15Z | WARN | auth-service | 615.90ms | Slow query detected
+2026-12-11T09:07:30Z | ERROR | order-service | 4744.84ms | Null pointer while serializing payload
+not-a-timestamp | INFO | order-service | 45.2ms | Bad timestamp format
+2026-12-11T09:10:00Z | INFO | auth-service | 124.81ms | Cache refreshed
+2026-12-11T09:11:15Z | CRITICAL | notification-worker | 995.32ms | Database connection pool exhausted
+2026-12-11T09:12:30Z | WARN | notification-worker | 339.31ms | Slow query detected
+2026-12-11T09:13:45Z | INFO | auth-service | 88.54ms | Session validated
+2026-12-11T09:15:00Z | INFO | auth-service | 13.04ms | Cache refreshed
+2026-12-11T09:16:15Z | CRITICAL | payment-gateway | 4033.66ms | Database connection pool exhausted
+2026-12-11T09:17:30Z | CRITICAL | payment-gateway | 1315.30ms | Upstream timeout after 5000ms
+2026-12-11T09:18:45Z | CRITICAL | payment-gateway | 4572.68ms | Redis cache miss fallback failed
+2026-12-11T09:20:00Z | WARN | payment-gateway | 244.38ms | Slow query detected
+2026-12-11T09:21:15Z | ERROR | payment-gateway | 4688.45ms | Redis cache miss fallback failed
+2026-12-11T09:22:30Z | INFO | notification-worker | 29.12ms | Request completed successfully
+2026-12-11T09:23:45Z | ERROR | order-service | 4517.15ms | Rate limit exceeded for tenant
+2026-12-11T09:25:00Z | INFO | inventory-api | 29.88ms | Request completed successfully
+2026-12-11T09:26:15Z | ERROR | inventory-api | 3018.21ms | Rate limit exceeded for tenant
+2026-12-11T09:27:30Z | INFO | notification-worker | 173.99ms | Session validated
+2026-12-11T09:28:45Z | CRITICAL | payment-gateway | 718.13ms | JWT signature verification failed
+2026-12-11T09:30:00Z | INFO | notification-worker | 172.75ms | Cache refreshed
+2026-12-11T09:31:15Z | INFO | order-service | 39.02ms | Session validated
+2026-12-11T09:32:30Z | WARN | notification-worker | 251.17ms | Slow query detected
+2026-12-11T09:33:45Z | CRITICAL | order-service | 595.89ms | JWT signature verification failed
+2026-12-11T09:35:00Z | INFO | inventory-api | 88.52ms | Health check passed
+2026-12-11T09:36:15Z | INFO | inventory-api | 109.52ms | Session validated
+2026-12-11T09:37:30Z | WARN | inventory-api | 615.09ms | Slow query detected
+2026-12-11T09:38:45Z | INFO | order-service | 135.25ms | Health check passed
+2026-12-11T09:40:00Z | INFO | order-service | 48.51ms | Cache refreshed
+2026-12-11T09:41:15Z | WARN | auth-service | 240.38ms | Slow query detected
+2026-12-11T09:42:30Z | CRITICAL | notification-worker | 3702.59ms | Redis cache miss fallback failed
+2026-12-11T09:43:45Z | ERROR | auth-service | invalid_ms | Unparseable latency field
+2026-12-11T09:45:00Z | INFO | notification-worker | 138.32ms | Session validated
+2026-12-11T09:46:15Z | INFO | notification-worker | 150.52ms | Request completed successfully
+2026-12-11T09:47:30Z | CRITICAL | inventory-api | 1808.19ms | Upstream timeout after 5000ms
+2026-12-11T09:48:45Z | INFO | auth-service | 90.63ms | Request completed successfully
+2026-12-11T09:50:00Z | INFO | inventory-api | 69.70ms | Health check passed
+2026-12-11T09:51:15Z | WARN | auth-service | 238.97ms | Slow query detected
+2026-12-11T09:52:30Z | INFO | inventory-api | 161.44ms | Health check passed
+2026-12-11T09:53:45Z | CRITICAL | inventory-api | 3425.02ms | Redis cache miss fallback failed
+2026-12-11T09:55:00Z | INFO | inventory-api | 72.14ms | Health check passed
+2026-12-11T09:56:15Z | INFO | notification-worker | 151.15ms | Health check passed
+2026-12-11T09:57:30Z | ERROR | payment-gateway | 3436.48ms | JWT signature verification failed
+2026-12-11T09:58:45Z | WARN | payment-gateway | 592.71ms | Slow query detected
+2026-12-11T10:00:00Z | INFO | notification-worker | 20.78ms | Request completed successfully
+2026-12-11T10:01:15Z | CRITICAL | auth-service | 2654.57ms | Null pointer while serializing payload
+2026-12-11T10:02:30Z | ERROR | order-service | 1749.91ms | JWT signature verification failed
+CORRUPT_RAW_LINE_99 missing delimiters and fields
+2026-12-11T10:05:00Z | INFO | inventory-api | 138.00ms | Session validated
+2026-12-11T10:06:15Z | WARN | auth-service | 227.60ms | Slow query detected
+2026-12-11T10:07:30Z | INFO | inventory-api | 174.59ms | Request completed successfully
+2026-12-11T10:08:45Z | INFO | inventory-api | 144.76ms | Session validated
+2026-12-11T10:10:00Z | INFO | payment-gateway | 102.42ms | Health check passed
+2026-12-11T10:11:15Z | ERROR | notification-worker | 3897.29ms | Null pointer while serializing payload
+2026-12-11T10:12:30Z | INFO | inventory-api | 160.59ms | Request completed successfully
+2026-12-11T10:13:45Z | CRITICAL | order-service | 4206.82ms | Database connection pool exhausted
+2026-12-11T10:15:00Z | INFO | auth-service | 53.62ms | Health check passed
+2026-12-11T10:16:15Z | INFO | notification-worker | 103.67ms | Cache refreshed
+2026-12-11T10:17:30Z | ERROR | notification-worker | 3068.46ms | Redis cache miss fallback failed
+2026-12-11T10:18:45Z | ERROR | payment-gateway | 2984.35ms | Redis cache miss fallback failed
+2026-12-11T10:20:00Z | INFO | auth-service | 34.88ms | Health check passed
+2026-12-11T10:21:15Z | INFO | inventory-api | 110.78ms | Session validated
+2026-12-11T10:22:30Z | INFO | inventory-api | 41.98ms | Health check passed
+2026-12-11T10:23:45Z | WARN | payment-gateway | 379.57ms | Slow query detected
+2026-12-11T10:25:00Z | INFO | auth-service | 70.43ms | Request completed successfully
+2026-12-11T10:26:15Z | INFO | notification-worker | 41.20ms | Request completed successfully
+2026-12-11T10:27:30Z | INFO | auth-service | 18.11ms | Cache refreshed
+2026-12-11T10:28:45Z | CRITICAL | payment-gateway | 1166.92ms | Redis cache miss fallback failed
+2026-12-11T10:30:00Z | INFO | inventory-api | 116.02ms | Health check passed
+2026-12-11T10:31:15Z | INFO | order-service | 137.95ms | Cache refreshed
+2026-12-11T10:32:30Z | CRITICAL | order-service | 2180.52ms | Upstream timeout after 5000ms
+2026-12-11T10:33:45Z | INFO | notification-worker | 59.99ms | Cache refreshed
+2026-12-11T10:35:00Z | WARN | notification-worker | 638.47ms | Slow query detected
+2026-12-11T10:36:15Z | CRITICAL | payment-gateway | 4574.20ms | Redis cache miss fallback failed
+2026-12-11T10:37:30Z | WARN | auth-service | 230.86ms | Slow query detected
+2026-12-11T10:38:45Z | INFO | inventory-api | 52.89ms | Session validated
+2026-12-11T10:40:00Z | ERROR | inventory-api | 1393.43ms | Database connection pool exhausted
+2026-12-11T10:41:15Z | WARN | auth-service | 603.29ms | Slow query detected
+not-a-timestamp | INFO | order-service | 45.2ms | Bad timestamp format
+2026-12-11T10:43:45Z | INFO | inventory-api | 61.42ms | Health check passed
+2026-12-11T10:45:00Z | ERROR | notification-worker | 3813.48ms | Database connection pool exhausted
+2026-12-11T10:46:15Z | INFO | notification-worker | 112.21ms | Health check passed
+2026-12-11T10:47:30Z | ERROR | payment-gateway | 4325.19ms | JWT signature verification failed
+2026-12-11T10:48:45Z | INFO | auth-service | 160.44ms | Session validated
+2026-12-11T10:50:00Z | CRITICAL | order-service | 2718.51ms | Redis cache miss fallback failed
+2026-12-11T10:51:15Z | WARN | notification-worker | 508.71ms | Slow query detected
+2026-12-11T10:52:30Z | INFO | payment-gateway | 40.15ms | Session validated
+2026-12-11T10:53:45Z | CRITICAL | inventory-api | 3457.90ms | JWT signature verification failed
+2026-12-11T10:55:00Z | INFO | inventory-api | 23.27ms | Session validated
+2026-12-11T10:56:15Z | CRITICAL | order-service | 4572.87ms | Redis cache miss fallback failed
+2026-12-11T10:57:30Z | WARN | order-service | 198.51ms | Slow query detected
+2026-12-11T10:58:45Z | INFO | auth-service | 68.66ms | Cache refreshed
+2026-12-11T11:00:00Z | INFO | auth-service | 25.35ms | Session validated
+2026-12-11T11:01:15Z | INFO | inventory-api | 48.36ms | Health check passed
+2026-12-11T11:02:30Z | ERROR | payment-gateway | 1361.67ms | Upstream timeout after 5000ms
+2026-12-11T11:03:45Z | ERROR | notification-worker | 1733.21ms | Rate limit exceeded for tenant
+CORRUPT_RAW_LINE_148 missing delimiters and fields
+2026-12-11T11:06:15Z | CRITICAL | auth-service | 1098.64ms | Redis cache miss fallback failed
+2026-12-11T11:07:30Z | INFO | notification-worker | 164.24ms | Session validated
+2026-12-11T11:08:45Z | ERROR | order-service | 1721.92ms | Rate limit exceeded for tenant
+2026-12-11T11:10:00Z | CRITICAL | order-service | 1104.96ms | Redis cache miss fallback failed
+2026-12-11T11:11:15Z | ERROR | notification-worker | 3968.46ms | Upstream timeout after 5000ms
+2026-12-11T11:12:30Z | INFO | inventory-api | 15.85ms | Cache refreshed
+2026-12-11T11:13:45Z | INFO | payment-gateway | 136.09ms | Health check passed
+2026-12-11T11:15:00Z | CRITICAL | auth-service | 4392.38ms | Database connection pool exhausted
+2026-12-11T11:16:15Z | ERROR | order-service | 1680.14ms | JWT signature verification failed
+2026-12-11T11:17:30Z | CRITICAL | auth-service | 1444.71ms | Redis cache miss fallback failed
+2026-12-11T11:18:45Z | ERROR | auth-service | 477.12ms | Redis cache miss fallback failed
+2026-12-11T11:20:00Z | WARN | notification-worker | 218.77ms | Slow query detected
+2026-12-11T11:21:15Z | INFO | order-service | 77.34ms | Session validated
+2026-12-11T11:22:30Z | CRITICAL | inventory-api | 4721.84ms | Redis cache miss fallback failed
+2026-12-11T11:23:45Z | INFO | inventory-api | 105.77ms | Cache refreshed
+2026-12-11T11:25:00Z | ERROR | order-service | 2563.00ms | Redis cache miss fallback failed
+2026-12-11T11:26:15Z | WARN | auth-service | 273.41ms | Slow query detected
+2026-12-11T11:27:30Z | INFO | auth-service | 91.65ms | Request completed successfully
+2026-12-11T11:28:45Z | ERROR | auth-service | 4012.96ms | Rate limit exceeded for tenant
+2026-12-11T11:30:00Z | INFO | notification-worker | 42.86ms | Session validated
+2026-12-11T11:31:15Z | INFO | inventory-api | 156.99ms | Cache refreshed
+2026-12-11T11:32:30Z | CRITICAL | order-service | 4761.78ms | Upstream timeout after 5000ms
+2026-12-11T11:33:45Z | INFO | auth-service | 124.05ms | Cache refreshed
+2026-12-11T11:35:00Z | CRITICAL | auth-service | 3616.72ms | JWT signature verification failed
+2026-12-11T11:36:15Z | CRITICAL | notification-worker | 3380.90ms | Null pointer while serializing payload
+2026-12-11T11:37:30Z | CRITICAL | auth-service | 1211.75ms | Redis cache miss fallback failed
+2026-12-11T11:38:45Z | ERROR | auth-service | invalid_ms | Unparseable latency field
+2026-12-11T11:40:00Z | CRITICAL | notification-worker | 4211.81ms | Database connection pool exhausted
+2026-12-11T11:41:15Z | INFO | notification-worker | 33.19ms | Session validated
+2026-12-11T11:42:30Z | CRITICAL | auth-service | 2205.08ms | Null pointer while serializing payload
+2026-12-11T11:43:45Z | WARN | payment-gateway | 576.61ms | Slow query detected
+2026-12-11T11:45:00Z | ERROR | notification-worker | 1938.14ms | Rate limit exceeded for tenant
+2026-12-11T11:46:15Z | INFO | auth-service | 95.75ms | Session validated
+2026-12-11T11:47:30Z | ERROR | payment-gateway | 3381.93ms | Redis cache miss fallback failed
+2026-12-11T11:48:45Z | CRITICAL | payment-gateway | 3811.22ms | Rate limit exceeded for tenant
+2026-12-11T11:50:00Z | ERROR | notification-worker | 2500.57ms | Database connection pool exhausted
+2026-12-11T11:51:15Z | INFO | payment-gateway | 121.17ms | Health check passed
+2026-12-11T11:52:30Z | CRITICAL | payment-gateway | 1458.74ms | Rate limit exceeded for tenant
+2026-12-11T11:53:45Z | CRITICAL | notification-worker | 478.49ms | JWT signature verification failed
+2026-12-11T11:55:00Z | INFO | payment-gateway | 50.72ms | Request completed successfully
+2026-12-11T11:56:15Z | INFO | auth-service | 114.65ms | Health check passed
+2026-12-11T11:57:30Z | ERROR | inventory-api | 2463.42ms | Redis cache miss fallback failed
+2026-12-11T11:58:45Z | INFO | order-service | 51.49ms | Cache refreshed
+2026-12-11T12:00:00Z | INFO | payment-gateway | 110.79ms | Session validated
+2026-12-11T12:01:15Z | INFO | payment-gateway | 109.89ms | Request completed successfully
+2026-12-11T12:02:30Z | INFO | auth-service | 127.89ms | Request completed successfully
+2026-12-11T12:03:45Z | CRITICAL | payment-gateway | 3672.76ms | Rate limit exceeded for tenant
+2026-12-11T12:05:00Z | INFO | inventory-api | 115.43ms | Request completed successfully
+2026-12-11T12:06:15Z | CRITICAL | payment-gateway | 2954.21ms | Null pointer while serializing payload
+2026-12-11T12:07:30Z | CRITICAL | inventory-api | 1675.31ms | Database connection pool exhausted
+2026-12-11T12:08:45Z | INFO | inventory-api | 135.98ms | Cache refreshed
+2026-12-11T12:10:00Z | ERROR | inventory-api | 3175.51ms | Upstream timeout after 5000ms
+2026-12-11T12:11:15Z | ERROR | order-service | 1116.09ms | Redis cache miss fallback failed
+2026-12-11T12:12:30Z | WARN | inventory-api | 624.49ms | Slow query detected
+2026-12-11T12:13:45Z | CRITICAL | order-service | 615.38ms | Redis cache miss fallback failed
+2026-12-11T12:15:00Z | INFO | payment-gateway | 142.63ms | Request completed successfully
+2026-12-11T12:16:15Z | WARN | payment-gateway | 405.37ms | Slow query detected
+2026-12-11T12:17:30Z | ERROR | notification-worker | 1751.73ms | Null pointer while serializing payload
+2026-12-11T12:18:45Z | INFO | order-service | 57.10ms | Session validated
+2026-12-11T12:20:00Z | WARN | payment-gateway | 340.61ms | Slow query detected
+2026-12-11T12:21:15Z | CRITICAL | notification-worker | 1974.48ms | Database connection pool exhausted
+2026-12-11T12:22:30Z | INFO | notification-worker | 64.06ms | Request completed successfully
+CORRUPT_RAW_LINE_211 missing delimiters and fields
+2026-12-11T12:25:00Z | ERROR | inventory-api | 2816.10ms | Rate limit exceeded for tenant
+2026-12-11T12:26:15Z | WARN | notification-worker | 263.56ms | Slow query detected
+2026-12-11T12:27:30Z | INFO | order-service | 50.66ms | Request completed successfully
+2026-12-11T12:28:45Z | CRITICAL | auth-service | 2098.45ms | Upstream timeout after 5000ms
+2026-12-11T12:30:00Z | ERROR | inventory-api | 3649.64ms | JWT signature verification failed
+2026-12-11T12:31:15Z | WARN | payment-gateway | 184.20ms | Slow query detected
+2026-12-11T12:32:30Z | INFO | order-service | 120.32ms | Session validated
+2026-12-11T12:33:45Z | CRITICAL | notification-worker | 4896.48ms | JWT signature verification failed
+2026-12-11T12:35:00Z | INFO | notification-worker | 101.59ms | Cache refreshed
+2026-12-11T12:36:15Z | ERROR | payment-gateway | 2933.13ms | Redis cache miss fallback failed
+2026-12-11T12:37:30Z | INFO | auth-service | 156.28ms | Request completed successfully
+2026-12-11T12:38:45Z | INFO | payment-gateway | 71.05ms | Cache refreshed
+2026-12-11T12:40:00Z | INFO | inventory-api | 48.79ms | Session validated
+2026-12-11T12:41:15Z | INFO | inventory-api | 43.91ms | Cache refreshed
+2026-12-11T12:42:30Z | ERROR | notification-worker | 4878.72ms | Redis cache miss fallback failed
+2026-12-11T12:43:45Z | CRITICAL | notification-worker | 4412.15ms | Rate limit exceeded for tenant
+2026-12-11T12:45:00Z | CRITICAL | order-service | 4735.83ms | Upstream timeout after 5000ms
+2026-12-11T12:46:15Z | WARN | inventory-api | 496.59ms | Slow query detected
+2026-12-11T12:47:30Z | INFO | payment-gateway | 153.16ms | Session validated
+2026-12-11T12:48:45Z | INFO | auth-service | 56.83ms | Session validated
+2026-12-11T12:50:00Z | INFO | order-service | 125.81ms | Session validated
+2026-12-11T12:51:15Z | INFO | payment-gateway | 33.56ms | Request completed successfully
+2026-12-11T12:52:30Z | INFO | order-service | 112.03ms | Session validated
+2026-12-11T12:53:45Z | INFO | inventory-api | 61.98ms | Request completed successfully
+2026-12-11T12:55:00Z | INFO | notification-worker | 89.24ms | Health check passed
+2026-12-11T12:56:15Z | INFO | order-service | 112.65ms | Health check passed
+2026-12-11T12:57:30Z | INFO | inventory-api | 158.24ms | Cache refreshed
+2026-12-11T12:58:45Z | WARN | order-service | 356.22ms | Slow query detected
+2026-12-11T13:00:00Z | WARN | notification-worker | 566.87ms | Slow query detected
+2026-12-11T13:01:15Z | INFO | notification-worker | 98.78ms | Session validated
+2026-12-11T13:02:30Z | WARN | payment-gateway | 313.75ms | Slow query detected
+2026-12-11T13:03:45Z | ERROR | payment-gateway | 2757.92ms | Null pointer while serializing payload
+2026-12-11T13:05:00Z | INFO | inventory-api | 90.91ms | Session validated
+2026-12-11T13:06:15Z | CRITICAL | auth-service | 975.56ms | Database connection pool exhausted
+2026-12-11T13:07:30Z | INFO | auth-service | 90.33ms | Cache refreshed
+2026-12-11T13:08:45Z | INFO | payment-gateway | 13.20ms | Health check passed
+2026-12-11T13:10:00Z | INFO | auth-service | 114.90ms | Session validated
+2026-12-11T13:11:15Z | ERROR | order-service | 1592.89ms | Null pointer while serializing payload
+2026-12-11T13:12:30Z | INFO | auth-service | 17.67ms | Request completed successfully

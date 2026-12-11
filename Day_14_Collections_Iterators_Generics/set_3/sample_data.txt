@@ -1,0 +1,11 @@
+Sample Input Registrations (9 total, including 2 exact duplicates):
+1. L-101 | Aarav Sharma | Course: Cloud-201 | Score: 88.5 | Seniority: 2 | Seq: 3 | Completed: {'PY-101', 'SQL-101', 'GIT-101', 'NET-102'}
+2. L-102 | Diya Nair    | Course: Cloud-201 | Score: 94.0 | Seniority: 3 | Seq: 5 | Completed: {'PY-101', 'SQL-101', 'GIT-101'}
+3. L-103 | Kabir Mehta  | Course: Data-301  | Score: 79.0 | Seniority: 3 | Seq: 2 | Completed: {'PY-101', 'SQL-101'}
+4. L-104 | Ananya Iyer  | Course: Data-301  | Score: 91.5 | Seniority: 1 | Seq: 1 | Completed: {'PY-101', 'SQL-101', 'GIT-101'}
+5. L-105 | Rohan Verma  | Course: Cloud-201 | Score: 88.5 | Seniority: 2 | Seq: 1 | Completed: {'PY-101', 'SQL-101', 'GIT-101'}
+6. L-106 | Sneha Rao    | Course: Data-301  | Score: 91.5 | Seniority: 2 | Seq: 4 | Completed: {'PY-101', 'GIT-101'}
+7. L-107 | Vikram Joshi | Course: Cloud-201 | Score: 76.0 | Seniority: 1 | Seq: 6 | Completed: {'PY-101', 'SQL-101', 'GIT-101'}
+8. Duplicate of L-101 (Aarav Sharma)
+9. Duplicate of L-103 (Kabir Mehta)
+Mandatory Prerequisites (frozenset): {'PY-101', 'SQL-101', 'GIT-101'}

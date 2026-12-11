@@ -1,0 +1,87 @@
+
+===================================================================================================================
+SUPPORT TICKET QUEUE MANAGEMENT SYSTEM
+===================================================================================================================
+
+Total tickets loaded: 30
+
+TASK 1: DUPLICATE REMOVAL
+------------------------------------------------------------
+Original ticket count : 30
+Unique ticket count   : 25
+Duplicate count       : 5
+
+UNIQUE TICKETS (EARLIEST DUPLICATE KEPT)
+--------------------------------------------------------------------------------
+T001, T002, T003, T004, T005, T006, T007, T008, T009, T010,
+T011, T012, T013, T014, T015, T016, T017, T018, T019, T020,
+T021, T022, T023, T024, T025
+Total displayed: 25
+
+TASK 2: SORTED BY PRIORITY, CREATION TIME AND TICKET NUMBER
+--------------------------------------------------------------------------------
+T001, T008, T015, T019, T022,
+T002, T004, T009, T014, T018, T025,
+T003, T006, T010, T017, T023,
+T005, T011, T013, T020, T024,
+T007, T012, T016, T021
+Total displayed: 25
+
+TASK 2: CHRONOLOGICAL ORDER USING OPERATOR.ATTRGETTER
+--------------------------------------------------------------------------------
+T001, T002, T003, T004, T005, T006, T007, T008, T009, T010,
+T011, T012, T013, T014, T015, T016, T017, T018, T019, T020,
+T021, T022, T023, T024, T025
+Total displayed: 25
+
+TASK 3: HEAPQ PRIORITY SERVICE ORDER
+--------------------------------------------------------------------------------
+T001, T008, T015, T019, T022,
+T002, T004, T009, T014, T018, T025,
+T003, T006, T010, T017, T023,
+T005, T011, T013, T020, T024,
+T007, T012, T016, T021
+Total displayed: 25
+
+TASK 4: TICKETS PER CATEGORY USING COUNTER
+------------------------------------------------------------
+Access         : 7
+Account        : 4
+Billing        : 7
+Technical      : 7
+
+TASK 4: TICKETS PER USER USING DEFAULTDICT
+------------------------------------------------------------
+Arjun          : 4
+Asha           : 5
+Kiran          : 3
+Meena          : 4
+Priya          : 4
+Ravi           : 5
+
+TASK 5: UNRESOLVED TICKETS USING CUSTOM ITERATOR
+------------------------------------------------------------
+T001 | Asha | Cannot login | Priority 5 | Open
+T002 | Ravi | Payment failed | Priority 4 | Open
+T004 | Arjun | Reset password | Priority 4 | Open
+T005 | Priya | Refund request | Priority 2 | Open
+T006 | Asha | Email not received | Priority 3 | Open
+T008 | Meena | Cannot download file | Priority 5 | Open
+T010 | Priya | Course access | Priority 3 | Open
+T011 | Kiran | Slow dashboard | Priority 2 | Open
+T013 | Ravi | Invoice copy | Priority 2 | Open
+T014 | Meena | Reset password | Priority 4 | Open
+T015 | Arjun | App crash | Priority 5 | Open
+T017 | Kiran | Refund request | Priority 3 | Open
+T018 | Asha | Course access | Priority 4 | Open
+T020 | Meena | Invoice copy | Priority 2 | Open
+T022 | Priya | Cannot login | Priority 5 | Open
+T023 | Kiran | Page not loading | Priority 3 | Open
+T025 | Ravi | Reset password | Priority 4 | Open
+
+Total unresolved tickets: 17
+Total resolved tickets  : 8
+
+===================================================================================================================
+END OF SUPPORT TICKET REPORT
+===================================================================================================================

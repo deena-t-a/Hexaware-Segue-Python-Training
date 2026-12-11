@@ -1,0 +1,28 @@
+=== Zone Conversions & Due Dates ===
+INV-DST-NY:
+  UTC          : 2026-10-01T16:00:00+00:00
+  Asia/Kolkata : 2026-10-01T21:30:00+05:30
+  America/NY   : 2026-10-01T12:00:00-04:00
+  Due (+30d)   : 2026-10-31T12:00:00-04:00
+INV-EXACT-DUE:
+  UTC          : 2026-11-11T10:49:00+00:00
+  Asia/Kolkata : 2026-11-11T16:19:00+05:30
+  America/NY   : 2026-11-11T11:19:00-05:00
+  Due (+30d)   : 2026-12-11T16:19:00+05:30
+INV-TZ-SHIFT:
+  UTC          : 2026-10-20T20:00:00+00:00
+  Asia/Kolkata : 2026-10-21T01:30:00+05:30
+  America/NY   : 2026-10-20T16:00:00-04:00
+  Due (+30d)   : 2026-11-19T20:00:00+00:00
+
+=== Boundary Checks ===
+Exact due boundary (as_of == due_at) overdue days: 0
+Paid invoice past due overdue days: 0
+Next working day after Thu 2026-12-24 (with Dec 25 holiday): 2026-12-28
+Lookup missing ID 'INV-999': None
+Lookup empty ID '': None
+
+=== Overdue Invoices (Sorted by Overdue Days Desc, Amount Desc) ===
+  INV-DST-NY: 41 days overdue | amount=1200.00
+  INV-HIGH-AMT: 21 days overdue | amount=2500.00
+  INV-TZ-SHIFT: 21 days overdue | amount=2500.00

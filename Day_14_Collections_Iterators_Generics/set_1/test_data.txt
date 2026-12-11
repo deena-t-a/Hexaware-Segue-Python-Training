@@ -1,0 +1,32 @@
+
+# TicketNo|User|Summary|Category|Priority|CreatedDateTime|Resolved
+T001|Asha|Cannot login|Access|5|2024-03-01 09:00|N
+T002|Ravi|Payment failed|Billing|4|2024-03-01 09:05|N
+T003|Meena|Page not loading|Technical|3|2024-03-01 09:10|Y
+T004|Arjun|Reset password|Access|4|2024-03-01 09:15|N
+T005|Priya|Refund request|Billing|2|2024-03-01 09:20|N
+T006|Asha|Email not received|Technical|3|2024-03-01 09:25|N
+T007|Ravi|Update profile|Account|1|2024-03-01 09:30|Y
+T008|Meena|Cannot download file|Technical|5|2024-03-01 09:35|N
+T009|Arjun|Payment failed|Billing|4|2024-03-01 09:40|Y
+T010|Priya|Course access|Access|3|2024-03-01 09:45|N
+T011|Kiran|Slow dashboard|Technical|2|2024-03-01 09:50|N
+T012|Asha|Change username|Account|1|2024-03-01 09:55|Y
+T013|Ravi|Invoice copy|Billing|2|2024-03-01 10:00|N
+T014|Meena|Reset password|Access|4|2024-03-01 10:05|N
+T015|Arjun|App crash|Technical|5|2024-03-01 10:10|N
+T016|Priya|Update address|Account|1|2024-03-01 10:15|Y
+T017|Kiran|Refund request|Billing|3|2024-03-01 10:20|N
+T018|Asha|Course access|Access|4|2024-03-01 10:25|N
+T019|Ravi|Cannot upload file|Technical|5|2024-03-01 10:30|Y
+T020|Meena|Invoice copy|Billing|2|2024-03-01 10:35|N
+T021|Arjun|Update profile|Account|1|2024-03-01 10:40|Y
+T022|Priya|Cannot login|Access|5|2024-03-01 10:45|N
+T023|Kiran|Page not loading|Technical|3|2024-03-01 10:50|N
+T024|Asha|Refund request|Billing|2|2024-03-01 10:55|Y
+T025|Ravi|Reset password|Access|4|2024-03-01 11:00|N
+T026|Asha|Cannot login|Access|5|2024-03-01 11:30|Y
+T027|Ravi|Payment failed|Billing|4|2024-03-01 11:35|Y
+T028|Meena|Page not loading|Technical|3|2024-03-01 11:40|N
+T029|Arjun|Reset password|Access|4|2024-03-01 11:45|Y
+T030|Priya|Refund request|Billing|2|2024-03-01 11:50|Y

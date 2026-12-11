@@ -1,0 +1,39 @@
+Total raw registrations received: 9
+Duplicates removed: 2 | Unique learners remaining: 7
+
+Mandatory prerequisites: ['GIT-101', 'PY-101', 'SQL-101']
+  [ELIGIBLE]   L-101 - Aarav Sharma (Cloud-201)
+  [ELIGIBLE]   L-102 - Diya Nair (Cloud-201)
+  [INELIGIBLE] L-103 - Kabir Mehta (Data-301) -> missing ['GIT-101']
+  [ELIGIBLE]   L-104 - Ananya Iyer (Data-301)
+  [ELIGIBLE]   L-105 - Rohan Verma (Cloud-201)
+  [INELIGIBLE] L-106 - Sneha Rao (Data-301) -> missing ['SQL-101']
+  [ELIGIBLE]   L-107 - Vikram Joshi (Cloud-201)
+
+--- Waitlist Promotion Order (heapq: seniority desc, seq asc) ---
+  #1 Promoted: L-102 - Diya Nair       | course=Cloud-201  | seniority=3 | seq=5
+  #2 Promoted: L-105 - Rohan Verma     | course=Cloud-201  | seniority=2 | seq=1
+  #3 Promoted: L-101 - Aarav Sharma    | course=Cloud-201  | seniority=2 | seq=3
+  #4 Promoted: L-104 - Ananya Iyer     | course=Data-301   | seniority=1 | seq=1
+  #5 Promoted: L-107 - Vikram Joshi    | course=Cloud-201  | seniority=1 | seq=6
+
+--- Final Roster Sorted by Key Function (course asc, score desc, name asc) ---
+  Cloud-201  | score= 94.0 | Diya Nair       (L-102)
+  Cloud-201  | score= 88.5 | Aarav Sharma    (L-101)
+  Cloud-201  | score= 88.5 | Rohan Verma     (L-105)
+  Cloud-201  | score= 76.0 | Vikram Joshi    (L-107)
+  Data-301   | score= 91.5 | Ananya Iyer     (L-104)
+
+--- Final Roster Sorted via Comparator (@total_ordering) ---
+  Cloud-201  | score= 94.0 | Diya Nair       (L-102)
+  Cloud-201  | score= 88.5 | Aarav Sharma    (L-101)
+  Cloud-201  | score= 88.5 | Rohan Verma     (L-105)
+  Cloud-201  | score= 76.0 | Vikram Joshi    (L-107)
+  Data-301   | score= 91.5 | Ananya Iyer     (L-104)
+
+Key-function sort matches @total_ordering sort: True
+
+--- Lazy Batch Iterator (batch_size=2) ---
+  Batch 1 (2): ['L-102:Diya Nair', 'L-101:Aarav Sharma']
+  Batch 2 (2): ['L-105:Rohan Verma', 'L-107:Vikram Joshi']
+  Batch 3 (1): ['L-104:Ananya Iyer']
