@@ -1,0 +1,31 @@
+=== TASK 1: OrderDAO Parameterised CRUD Operations ===
+Created & Read Order #1: (1, 'Alice Johnson', 'PLACED', 90.0)
+Updated Order #1 Status: (1, 'SHIPPED')
+Deleted Order #2; Remaining Orders: [(1, 'Alice Johnson')]
+
+=== TASK 2: Stored Procedure usp_PlaceOrder & Rollback on Insufficient Stock ===
+Initial Stock for ProductId=3 (27-inch Monitor): 2 | Total Orders: 1
+Valid Call -> `{CALL dbo.usp_PlaceOrder(?, ?, ?)}` succeeded: {'order_id': 3, 'total_amount': 580.0, 'remaining_stock': 0}
+Stock after valid order: 0 | Total Orders: 2
+Attempting order for ProductId=3 with quantity=5 (exceeds remaining stock=0)...
+Stored Procedure Exception Caught: Insufficient stock (available=0, requested=5). Rolling back.
+Post-Rollback Verification -> Stock=0 (unchanged), Total Orders=2 (no partial row)
+
+=== TASK 3: SQL Injection Demonstration vs. Parameterised Query ===
+Malicious Input       : "' OR '1'='1"
+String-Formatted SQL  : SELECT OrderId, CustomerName, TotalAmount FROM Orders WHERE CustomerName = '' OR '1'='1';
+  -> Result (VULNERABLE): Returned 2 rows -> [(1, 'Alice Johnson', 90.0), (3, 'Claire Danes', 580.0)]
+Parameterised SQL     : SELECT OrderId, CustomerName, TotalAmount FROM Orders WHERE CustomerName = ?; | params=("' OR '1'='1",)
+  -> Result (PROTECTED) : Returned 0 rows -> []
+
+=== TASK 4: Reading vw_order_summary with fetchone(), fetchmany(), fetchall() ===
+fetchone()     -> (1, 'Alice Johnson', 'SKU-101', 2, 90.0, 'SHIPPED')
+fetchmany(2)   -> [(1, 'Alice Johnson', 'SKU-101', 2, 90.0, 'SHIPPED'), (3, 'Claire Danes', 'SKU-103', 2, 580.0, 'CONFIRMED')]
+fetchall()     -> [(1, 'Alice Johnson', 'SKU-101', 2, 90.0, 'SHIPPED'), (3, 'Claire Danes', 'SKU-103', 2, 580.0, 'CONFIRMED')]
+
+=== TASK 5: ThreadPoolExecutor Placing 20 Orders Concurrently (1 Connection per Thread) ===
+Starting Stock for ProductId=1 (Wireless Keyboard): 30
+Placed 20 concurrent orders across 5 worker threads: ['PoolWorker_0', 'PoolWorker_1', 'PoolWorker_2', 'PoolWorker_3', 'PoolWorker_4']
+Sample first 3 concurrent results: [{'order_idx': 1, 'thread': 'PoolWorker_0', 'order_id': 4, 'total_amount': 45.0, 'remaining_stock': 29}, {'order_idx': 2, 'thread': 'PoolWorker_1', 'order_id': 5, 'total_amount': 45.0, 'remaining_stock': 28}, {'order_idx': 3, 'thread': 'PoolWorker_2', 'order_id': 10, 'total_amount': 45.0, 'remaining_stock': 23}]
+Final Stock for ProductId=1 (30 - 20 = 10): 10
+Final Total Orders in Database: 22
